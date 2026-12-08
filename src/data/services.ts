@@ -43,12 +43,12 @@ export const services: Service[] = [
     id: 'design-and-branding',
     name: 'Design & branding',
     description:
-      'Visual identity, layout and type designed for the screen first. Every project starts in Figma, so you see and approve the site before a line of it is built.',
+      'Visual identity, layout and type designed for the screen first. Every project starts with a full design, so you see and approve the site before any of it is built.',
   },
   {
     id: 'hosting-and-maintenance',
     name: 'Hosting & maintenance',
     description:
-      'We host what we build on AWS and keep it fast, secure and up to date after launch. Content changes and new pages are handled by the people who made the site.',
+      'We host what we build and keep it fast, secure and up to date after launch. Content changes and new pages are handled by the people who made the site.',
   },
 ];

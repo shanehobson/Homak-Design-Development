@@ -25,7 +25,7 @@ export const faqs: Faq[] = [
   {
     question: 'What does the process look like?',
     answer:
-      'It starts with a conversation about your business, who the site is for, and what it has to do. Ksenia designs the site in Figma, and you review and approve it before anything is built. Shane then builds it, we test it together on real phones and laptops, and we launch it on your domain.',
+      'It starts with a conversation about your business, who the site is for, and what it has to do. Ksenia designs the site, and you review and approve the design before anything is built. Shane then builds it, we test it together on real phones and laptops, and we launch it on your domain.',
   },
   {
     question: 'How long does a project take?',
@@ -35,7 +35,7 @@ export const faqs: Faq[] = [
   {
     question: 'What do you build with?',
     answer:
-      'Modern web frameworks such as Astro for content sites, and the same family of tools for applications, with payments through Stripe where a site takes money. Sites are hosted on AWS behind a global CDN, which is why they stay fast for visitors wherever they are.',
+      'We pick the tools to suit the project, not the other way round. What matters to you is the result: a site that loads quickly on a phone, shows up in search, takes bookings or payments where you need them, and stays fast for visitors wherever they are. The technical choices are ours to get right, and we are happy to walk you through them if you are curious.',
   },
   {
     question: 'Can you help us use AI in our business?',
@@ -45,7 +45,7 @@ export const faqs: Faq[] = [
   {
     question: 'Do you handle hosting and the domain?',
     answer:
-      'Yes. We host what we build, set up the domain, certificates and email, and keep the site updated after launch. If you would rather own the hosting yourself, we set it up in your own accounts and hand over the keys.',
+      'Yes. We host what we build, set up the domain and email, and keep the site updated after launch. If you would rather own the hosting yourself, we set it up in your own accounts and hand over the keys.',
   },
   {
     question: 'What happens after the site launches?',
