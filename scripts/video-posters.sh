@@ -19,9 +19,9 @@ trap 'rm -rf "$tmp"' EXIT
 
 # video|poster name|timestamp in seconds. Each timestamp is picked by eye to
 # show the product at its best, so check it again if a video is re-cut.
+# BKB & Co. is not listed because its poster is a hand-picked homepage image.
 posters=(
   "zaera.mp4|zaera|72.5"
-  "bkb-co.mp4|bkb-co|38.8"
   "max-mani.mp4|max-manicure|22.5"
   "nightingale.mp4|nightingale-nails|22.6"
   "science-of-dance.mp4|science-of-dance|1"
