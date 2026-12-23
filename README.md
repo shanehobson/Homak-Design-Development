@@ -83,6 +83,10 @@ a component.
   }
   ```
 
+  To make the poster from a frame of the video, add the video and a timestamp to
+  `scripts/video-posters.sh` and run it. The script recreates every poster in
+  its list, and needs `ffmpeg`, `magick` and `cwebp`.
+
   Descriptions describe the product and who it is for, not how it was
   built — the modal deliberately carries no technology listing.
 
